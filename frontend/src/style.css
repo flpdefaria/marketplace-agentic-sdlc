@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@import "tailwindcss-primeui";
+/* Animações dos ícones Lucide no hover/foco do host `.icon-motion` (vindas do Atlas). */
+@import "./assets/icon-motion.css";
+
+/* O harness de QA visual nunca pode gerar classes no CSS de produção. */
+@source not "../visual";
+
+/* Variante dark do Tailwind segue a mesma classe que o PrimeVue (darkModeSelector: '.app-dark'). */
+@custom-variant dark (&:where(.app-dark, .app-dark *));

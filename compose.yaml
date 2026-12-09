@@ -1,0 +1,29 @@
+# API + Postgres para desenvolvimento e demo. Credenciais só locais; o banco não é publicado no host.
+# O banco fica em tmpfs: cada subida começa do seed, porque o seed tem propostas relativas a "hoje".
+name: marketplace
+
+services:
+  db:
+    image: postgres:18.7-alpine
+    environment:
+      POSTGRES_DB: marketplace
+      POSTGRES_USER: marketplace
+      POSTGRES_PASSWORD: marketplace
+    tmpfs:
+      - /var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U marketplace -d marketplace"]
+      interval: 1s
+      timeout: 3s
+      retries: 30
+
+  api:
+    build: ./backend
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__Marketplace: Host=db;Database=marketplace;Username=marketplace;Password=marketplace
+    ports:
+      - "127.0.0.1:${API_PORT:-5080}:5080"
+    depends_on:
+      db:
+        condition: service_healthy

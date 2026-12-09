@@ -1,0 +1,907 @@
+{
+  "source": {
+    "url": "https://www.figma.com/design/W9fWmL7sSedbldo1BbfGep/Poc-ResolveContoso-%E2%80%A2--M%C3%B3dulo-?node-id=2017-5277",
+    "fileKey": "W9fWmL7sSedbldo1BbfGep",
+    "nodeId": "2017:5277",
+    "nodeName": "Tela · Pedidos publicados · Proposta B",
+    "retrievedAt": "2026-11-20T01:32:00Z",
+    "tools": [
+      "get_screenshot",
+      "get_variable_defs",
+      "get_design_context"
+    ]
+  },
+  "frame": {
+    "width": 1440,
+    "height": 994,
+    "exportScale": 1
+  },
+  "tokens": [
+    {
+      "name": "primary/color",
+      "value": "#2564cf"
+    },
+    {
+      "name": "highlight/color",
+      "value": "#1046a0"
+    },
+    {
+      "name": "highlight/background",
+      "value": "#d7e6fe"
+    },
+    {
+      "name": "text/color",
+      "value": "#1f2937"
+    },
+    {
+      "name": "text/muted/color",
+      "value": "#6b7280"
+    },
+    {
+      "name": "avatar/background",
+      "value": "#e5e7eb"
+    },
+    {
+      "name": "avatar/color",
+      "value": "#374151"
+    },
+    {
+      "name": "avatar/font/size",
+      "value": "14"
+    },
+    {
+      "name": "avatar/width",
+      "value": "32"
+    },
+    {
+      "name": "avatar/group/offset",
+      "value": "-10"
+    },
+    {
+      "name": "avatar/group/border/color",
+      "value": "#ffffff"
+    },
+    {
+      "name": "card/border/radius",
+      "value": "12"
+    },
+    {
+      "name": "card/background",
+      "value": "#ffffff"
+    },
+    {
+      "name": "card/color",
+      "value": "#1f2937"
+    },
+    {
+      "name": "card/shadow",
+      "value": "0 1px 2px -1px #0000001A, 0 1px 3px 0 #0000001A"
+    },
+    {
+      "name": "togglebutton/background",
+      "value": "#f9fafb"
+    },
+    {
+      "name": "togglebutton/checked/background",
+      "value": "#f9fafb"
+    },
+    {
+      "name": "togglebutton/color",
+      "value": "#4b5563"
+    },
+    {
+      "name": "togglebutton/checked/color",
+      "value": "#030712"
+    },
+    {
+      "name": "togglebutton/content/checked/background",
+      "value": "#ffffff"
+    },
+    {
+      "name": "togglebutton/padding",
+      "value": "4"
+    },
+    {
+      "name": "togglebutton/content/padding/x",
+      "value": "10"
+    },
+    {
+      "name": "togglebutton/content/padding/y",
+      "value": "4.5"
+    },
+    {
+      "name": "togglebutton/font/size",
+      "value": "14"
+    },
+    {
+      "name": "togglebutton/font/weight",
+      "value": "500"
+    },
+    {
+      "name": "togglebutton/content/checked/shadow",
+      "value": "0 1px 2px #1212171F"
+    },
+    {
+      "name": "button/font/size",
+      "value": "14"
+    },
+    {
+      "name": "button/label/font/weight",
+      "value": "500"
+    },
+    {
+      "name": "button/gap",
+      "value": "8"
+    },
+    {
+      "name": "button/padding/x",
+      "value": "16"
+    },
+    {
+      "name": "button/padding/y",
+      "value": "8.5"
+    },
+    {
+      "name": "button/border/radius",
+      "value": "6"
+    },
+    {
+      "name": "button/primary/background",
+      "value": "#2564cf"
+    },
+    {
+      "name": "button/primary/color",
+      "value": "#ffffff"
+    },
+    {
+      "name": "button/outlined/secondary/border/color",
+      "value": "#9ca3af"
+    },
+    {
+      "name": "button/outlined/secondary/color",
+      "value": "#1f2937"
+    },
+    {
+      "name": "button/text/secondary/color",
+      "value": "#1f2937"
+    },
+    {
+      "name": "button/icon/only/width",
+      "value": "40"
+    },
+    {
+      "name": "tag/font/size",
+      "value": "11"
+    },
+    {
+      "name": "tag/font/weight",
+      "value": "500"
+    },
+    {
+      "name": "tag/gap",
+      "value": "4"
+    },
+    {
+      "name": "tag/padding/x",
+      "value": "6"
+    },
+    {
+      "name": "tag/padding/y",
+      "value": "2"
+    },
+    {
+      "name": "tag/rounded/border/radius",
+      "value": "12"
+    },
+    {
+      "name": "tag/icon/size",
+      "value": "12"
+    },
+    {
+      "name": "tag/primary/background",
+      "value": "#d7e6fe"
+    },
+    {
+      "name": "tag/primary/color",
+      "value": "#1046a0"
+    },
+    {
+      "name": "tag/success/background",
+      "value": "#dcfce7"
+    },
+    {
+      "name": "tag/success/color",
+      "value": "#15803d"
+    },
+    {
+      "name": "tag/warn/background",
+      "value": "#ffedd5"
+    },
+    {
+      "name": "tag/warn/color",
+      "value": "#c2410c"
+    },
+    {
+      "name": "tag/danger/background",
+      "value": "#fee2e2"
+    },
+    {
+      "name": "tag/danger/color",
+      "value": "#b91c1c"
+    },
+    {
+      "name": "tag/info/background",
+      "value": "#cffafe"
+    },
+    {
+      "name": "tag/info/color",
+      "value": "#0e7490"
+    },
+    {
+      "name": "tag/contrast/background",
+      "value": "#030712"
+    },
+    {
+      "name": "tag/contrast/color",
+      "value": "#ffffff"
+    }
+  ],
+  "primevue": [
+    {
+      "nodeId": "2017:5380",
+      "component": "SelectButton",
+      "status": "unresolved"
+    },
+    {
+      "nodeId": "2017:5380",
+      "component": "Button",
+      "status": "unresolved"
+    },
+    {
+      "nodeId": "2016:562",
+      "component": "Tag",
+      "status": "unresolved"
+    },
+    {
+      "nodeId": "2016:562",
+      "component": "AvatarGroup/Avatar",
+      "status": "unresolved"
+    },
+    {
+      "nodeId": "2016:562",
+      "component": "Divider",
+      "status": "unresolved"
+    }
+  ],
+  "checks": [
+    {
+      "nodeId": "2017:5278",
+      "nodeName": "nav-rail",
+      "selector": "nav[aria-label=\"Navegação principal\"]",
+      "props": {
+        "width": 72,
+        "height": 994,
+        "backgroundColor": "#f9fafb"
+      }
+    },
+    {
+      "nodeId": "2017:5278",
+      "nodeName": "nav-rail / Pedidos (selected)",
+      "selector": "nav a[aria-current=\"page\"]",
+      "props": {
+        "width": 48,
+        "height": 48,
+        "borderRadius": 6,
+        "backgroundColor": "#2564cf",
+        "color": "#ffffff"
+      }
+    },
+    {
+      "nodeId": "2017:5278",
+      "nodeName": "nav-rail / item (Início)",
+      "selector": "nav button[aria-label=\"Início\"]",
+      "props": {
+        "width": 48,
+        "height": 48,
+        "borderRadius": 6,
+        "color": "#1f2937"
+      }
+    },
+    {
+      "nodeId": "2017:5278",
+      "nodeName": "nav-rail / item icon",
+      "selector": "nav button[aria-label=\"Início\"] svg",
+      "props": {
+        "width": 24,
+        "height": 24,
+        "strokeWidth": 1.5
+      }
+    },
+    {
+      "nodeId": "2017:5278",
+      "nodeName": "nav-rail / logomark",
+      "selector": "nav img",
+      "props": {
+        "width": 32,
+        "height": 32
+      }
+    },
+    {
+      "nodeId": "2017:5278",
+      "nodeName": "nav-rail / account avatar",
+      "selector": "nav .p-avatar",
+      "props": {
+        "width": 32,
+        "height": 32,
+        "backgroundColor": "#e5e7eb",
+        "color": "#374151",
+        "fontSize": 14
+      },
+      "text": "MC"
+    },
+    {
+      "nodeId": "2017:5277",
+      "nodeName": "main (page margin)",
+      "selector": "main",
+      "props": {
+        "paddingLeft": 40,
+        "paddingRight": 40,
+        "paddingTop": 32,
+        "backgroundColor": "#ffffff"
+      }
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "page-header",
+      "selector": "main header",
+      "props": {
+        "gap": 16
+      }
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "heading / title",
+      "selector": "main h1",
+      "props": {
+        "fontFamily": "Inter",
+        "fontSize": 24,
+        "fontWeight": "600",
+        "lineHeight": 32,
+        "color": "#1f2937"
+      },
+      "text": "Meus pedidos"
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "heading / description",
+      "selector": "main h1 + p",
+      "props": {
+        "fontSize": 14,
+        "lineHeight": 20,
+        "color": "#6b7280"
+      },
+      "text": "Compare as propostas recebidas e contrate o profissional certo para cada pedido."
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "Title Actions",
+      "selector": "main header > div:first-child > div:last-child",
+      "props": {
+        "gap": 8
+      }
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "selectbutton perfil",
+      "selector": ".p-selectbutton[aria-label=\"Perfil\"]",
+      "props": {
+        "backgroundColor": "#f9fafb",
+        "height": 40
+      }
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "selectbutton perfil / Cliente (checked)",
+      "selector": ".p-selectbutton[aria-label=\"Perfil\"] .p-togglebutton-checked",
+      "props": {
+        "color": "#030712",
+        "fontSize": 14,
+        "fontWeight": "500"
+      },
+      "text": "Cliente"
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "selectbutton perfil / checked content",
+      "selector": ".p-selectbutton[aria-label=\"Perfil\"] .p-togglebutton-checked .p-togglebutton-content",
+      "props": {
+        "backgroundColor": "#ffffff",
+        "paddingLeft": 10,
+        "paddingRight": 10,
+        "paddingTop": 4.5
+      }
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "selectbutton perfil / Profissional",
+      "selector": ".p-selectbutton[aria-label=\"Perfil\"] .p-togglebutton:not(.p-togglebutton-checked)",
+      "props": {
+        "color": "#4b5563"
+      },
+      "text": "Profissional"
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "button primary Novo pedido",
+      "selector": "main header > div:first-child .p-button",
+      "props": {
+        "height": 40,
+        "backgroundColor": "#2564cf",
+        "color": "#ffffff",
+        "borderRadius": 6,
+        "paddingLeft": 16,
+        "paddingRight": 16,
+        "gap": 8,
+        "fontSize": 14
+      },
+      "text": "Novo pedido"
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "page-toolbar",
+      "selector": "main header > div:nth-child(2)",
+      "props": {
+        "height": 72,
+        "backgroundColor": "#f9fafb",
+        "borderRadius": 6,
+        "paddingTop": 16,
+        "paddingLeft": 16,
+        "paddingRight": 16,
+        "gap": 24
+      }
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "toolbar selectbutton / Todos (checked)",
+      "selector": ".p-selectbutton[aria-label=\"Filtrar pedidos\"] .p-togglebutton-checked",
+      "props": {
+        "color": "#030712"
+      },
+      "text": "Todos (4)"
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "toolbar selectbutton",
+      "selector": ".p-selectbutton[aria-label=\"Filtrar pedidos\"]",
+      "props": {
+        "height": 40
+      }
+    },
+    {
+      "nodeId": "2017:5380",
+      "nodeName": "button outlined secondary Mais recentes",
+      "selector": "main header > div:nth-child(2) .p-button",
+      "props": {
+        "height": 40,
+        "borderColor": "#9ca3af",
+        "color": "#1f2937",
+        "borderRadius": 6,
+        "paddingLeft": 16,
+        "fontSize": 14
+      },
+      "text": "Mais recentes"
+    },
+    {
+      "nodeId": "2017:5721",
+      "nodeName": "content",
+      "selector": "main section > div.flex-col",
+      "props": {
+        "gap": 32
+      }
+    },
+    {
+      "nodeId": "2017:5722",
+      "nodeName": "resumo",
+      "selector": "section[aria-label=\"Resumo\"]",
+      "props": {
+        "gap": 24,
+        "height": 128
+      }
+    },
+    {
+      "nodeId": "2017:5722",
+      "nodeName": "_resumo-card 1",
+      "selector": "section[aria-label=\"Resumo\"] > div:nth-child(1)",
+      "props": {
+        "width": 413.33,
+        "height": 128,
+        "paddingTop": 24,
+        "paddingLeft": 24,
+        "gap": 16,
+        "borderRadius": 12,
+        "backgroundColor": "#ffffff"
+      },
+      "tolerance": {
+        "px": 1
+      }
+    },
+    {
+      "nodeId": "2017:5722",
+      "nodeName": "_resumo-card / icon tile",
+      "selector": "section[aria-label=\"Resumo\"] > div:nth-child(1) > div:first-child",
+      "props": {
+        "width": 48,
+        "height": 48,
+        "borderRadius": 8,
+        "backgroundColor": "#d7e6fe",
+        "color": "#1046a0"
+      }
+    },
+    {
+      "nodeId": "2017:5722",
+      "nodeName": "_resumo-card / label",
+      "selector": "section[aria-label=\"Resumo\"] > div:nth-child(1) > div:nth-child(2) > p:first-child",
+      "props": {
+        "fontSize": 12,
+        "lineHeight": 16,
+        "color": "#6b7280"
+      },
+      "text": "Pedidos ativos"
+    },
+    {
+      "nodeId": "2017:5722",
+      "nodeName": "_resumo-card / value (display/sm)",
+      "selector": "section[aria-label=\"Resumo\"] > div:nth-child(1) div.items-center > p",
+      "props": {
+        "fontSize": 32,
+        "lineHeight": 40,
+        "fontWeight": "600",
+        "letterSpacing": -0.64,
+        "color": "#1f2937"
+      },
+      "text": "4"
+    },
+    {
+      "nodeId": "2017:5722",
+      "nodeName": "_resumo-card / helper (caption/md)",
+      "selector": "section[aria-label=\"Resumo\"] > div:nth-child(1) > div:nth-child(2) > p:last-child",
+      "props": {
+        "fontSize": 12,
+        "lineHeight": 16,
+        "letterSpacing": 0.24,
+        "color": "#6b7280"
+      },
+      "text": "Em andamento ou aguardando propostas"
+    },
+    {
+      "nodeId": "2017:5722",
+      "nodeName": "_resumo-card / Tag danger",
+      "selector": "section[aria-label=\"Resumo\"] > div:nth-child(1) .p-tag",
+      "props": {
+        "backgroundColor": "#fee2e2",
+        "color": "#b91c1c",
+        "fontSize": 11,
+        "fontWeight": "500",
+        "paddingLeft": 6,
+        "paddingTop": 2,
+        "borderRadius": 12
+      },
+      "text": "1 urgente"
+    },
+    {
+      "nodeId": "2017:5722",
+      "nodeName": "_resumo-card 2 / Tag success",
+      "selector": "section[aria-label=\"Resumo\"] > div:nth-child(2) .p-tag",
+      "props": {
+        "backgroundColor": "#dcfce7",
+        "color": "#15803d",
+        "fontSize": 11,
+        "fontWeight": "500",
+        "paddingLeft": 6,
+        "paddingTop": 2,
+        "borderRadius": 12
+      },
+      "text": "+3 hoje"
+    },
+    {
+      "nodeId": "2017:5722",
+      "nodeName": "_resumo-card 2 / value",
+      "selector": "section[aria-label=\"Resumo\"] > div:nth-child(2) div.items-center > p",
+      "text": "9"
+    },
+    {
+      "nodeId": "2017:5722",
+      "nodeName": "_resumo-card 3 / Tag warn",
+      "selector": "section[aria-label=\"Resumo\"] > div:nth-child(3) .p-tag",
+      "props": {
+        "backgroundColor": "#ffedd5",
+        "color": "#c2410c",
+        "fontSize": 11,
+        "fontWeight": "500",
+        "paddingLeft": 6,
+        "paddingTop": 2,
+        "borderRadius": 12
+      },
+      "text": "Responder"
+    },
+    {
+      "nodeId": "2017:5722",
+      "nodeName": "_resumo-card 3 / value",
+      "selector": "section[aria-label=\"Resumo\"] > div:nth-child(3) div.items-center > p",
+      "text": "3"
+    },
+    {
+      "nodeId": "2017:5757",
+      "nodeName": "pedidos grid",
+      "selector": "ul[aria-label=\"Pedidos\"]",
+      "props": {
+        "gap": 24
+      }
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "_pedido-card-v2 (Pintura)",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(1) article",
+      "props": {
+        "width": 632,
+        "height": 289,
+        "paddingTop": 24,
+        "paddingLeft": 24,
+        "gap": 16,
+        "borderRadius": 12,
+        "backgroundColor": "#ffffff"
+      }
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card / Tag primary Pintura",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(1) .p-tag",
+      "props": {
+        "backgroundColor": "#d7e6fe",
+        "color": "#1046a0",
+        "fontSize": 11,
+        "fontWeight": "500",
+        "paddingLeft": 6,
+        "paddingTop": 2,
+        "borderRadius": 12
+      },
+      "text": "Pintura"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card / tag icon",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(1) .p-tag svg",
+      "props": {
+        "width": 12,
+        "height": 12
+      }
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card / Mais ações (text rounded icon button)",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(1) button[aria-label^=\"Mais ações\"]",
+      "props": {
+        "width": 40,
+        "height": 40,
+        "color": "#1f2937"
+      }
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card / title (heading/sm)",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(1) h2",
+      "props": {
+        "fontSize": 18,
+        "lineHeight": 24,
+        "fontWeight": "600",
+        "color": "#1f2937"
+      },
+      "text": "Pintura de apartamento de dois quartos"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card / description (body/md)",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(1) h2 + p",
+      "props": {
+        "fontSize": 14,
+        "lineHeight": 20,
+        "color": "#6b7280"
+      }
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card / meta (caption/md)",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(1) article > div:nth-child(3)",
+      "props": {
+        "gap": 16,
+        "fontSize": 12,
+        "letterSpacing": 0.24,
+        "color": "#6b7280"
+      },
+      "text": "São Paulo, SP Publicado em 12 de jan. de 2026"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card / meta icon",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(1) article > div:nth-child(3) svg",
+      "props": {
+        "width": 16,
+        "height": 16
+      }
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card / avatar",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(1) .p-avatar",
+      "props": {
+        "width": 32,
+        "height": 32,
+        "fontSize": 14,
+        "backgroundColor": "#e5e7eb",
+        "color": "#374151",
+        "borderColor": "#ffffff",
+        "borderWidth": 2
+      }
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card / offer total (body/sm-strong)",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(1) article > div:last-child > div.flex-col > p:first-child",
+      "props": {
+        "fontSize": 12,
+        "lineHeight": 16,
+        "fontWeight": "600",
+        "color": "#1f2937"
+      },
+      "text": "3 propostas"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card / offer value (caption/md)",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(1) article > div:last-child > div.flex-col > p:last-child",
+      "props": {
+        "fontSize": 12,
+        "letterSpacing": 0.24,
+        "color": "#6b7280"
+      },
+      "text": "a partir de R$ 1.850"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card / CTA Ver propostas",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(1) article > div:last-child > .p-button",
+      "props": {
+        "height": 40,
+        "backgroundColor": "#2564cf",
+        "color": "#ffffff",
+        "gap": 8,
+        "paddingLeft": 16,
+        "borderRadius": 6
+      },
+      "text": "Ver propostas"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card 2 / Tag warn Elétrica",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(2) .p-tag:nth-child(1)",
+      "props": {
+        "backgroundColor": "#ffedd5",
+        "color": "#c2410c",
+        "fontSize": 11,
+        "fontWeight": "500",
+        "paddingLeft": 6,
+        "paddingTop": 2,
+        "borderRadius": 12
+      },
+      "text": "Elétrica"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card 2 / Tag success Nova proposta",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(2) .p-tag:nth-child(2)",
+      "props": {
+        "backgroundColor": "#dcfce7",
+        "color": "#15803d",
+        "fontSize": 11,
+        "fontWeight": "500",
+        "paddingLeft": 6,
+        "paddingTop": 2,
+        "borderRadius": 12
+      },
+      "text": "Nova proposta"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card 2 / offer",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(2) article > div:last-child > div.flex-col",
+      "text": "1 proposta R$ 220"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card 3 / Tag contrast Montagem",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(3) .p-tag",
+      "props": {
+        "backgroundColor": "#030712",
+        "color": "#ffffff",
+        "fontSize": 11,
+        "fontWeight": "500",
+        "paddingLeft": 6,
+        "paddingTop": 2,
+        "borderRadius": 12
+      },
+      "text": "Montagem de móveis"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card 3 / Editar pedido (outlined secondary)",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(3) article > div:last-child > .p-button",
+      "props": {
+        "height": 40,
+        "borderColor": "#9ca3af",
+        "color": "#1f2937",
+        "fontSize": 14
+      },
+      "text": "Editar pedido"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card 3 / sem propostas",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(3) article > div:last-child > div.flex-col",
+      "text": "Nenhuma proposta ainda Profissionais da região já podem ver seu pedido"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card 4 / Tag info Hidráulica",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(4) .p-tag:nth-child(1)",
+      "props": {
+        "backgroundColor": "#cffafe",
+        "color": "#0e7490",
+        "fontSize": 11,
+        "fontWeight": "500",
+        "paddingLeft": 6,
+        "paddingTop": 2,
+        "borderRadius": 12
+      },
+      "text": "Hidráulica"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card 4 / Tag danger Urgente",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(4) .p-tag:nth-child(2)",
+      "props": {
+        "backgroundColor": "#fee2e2",
+        "color": "#b91c1c",
+        "fontSize": 11,
+        "fontWeight": "500",
+        "paddingLeft": 6,
+        "paddingTop": 2,
+        "borderRadius": 12
+      },
+      "text": "Urgente"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card 4 / avatar +2",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(4) .p-avatar:last-child",
+      "props": {
+        "width": 32,
+        "height": 32
+      },
+      "text": "+2"
+    },
+    {
+      "nodeId": "2016:562",
+      "nodeName": "card 4 (Hidráulica)",
+      "selector": "ul[aria-label=\"Pedidos\"] > li:nth-child(4) article",
+      "props": {
+        "width": 632,
+        "height": 289
+      }
+    }
+  ],
+  "notes": [
+    "Reference = .figma-cache/W9fWmL7sSedbldo1BbfGep/2017-5277/screenshot.png (get_screenshot do frame inteiro, 1440x994 a 1x), sem recorte: o capture root é o div raiz do App.vue.",
+    "Valores esperados: variables.json (get_variable_defs) e design-context.md do cache; alturas de card/resumo derivadas do auto layout (card: 24+40+16+24+8+20+16+16+16+14+1+14+16+40+24 = 289; resumo 128 pelo screenshot).",
+    "PrimeVue MCP não está carregado nesta sessão: mapeamentos marcados como unresolved."
+  ]
+}
