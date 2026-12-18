@@ -9,6 +9,7 @@ import { ArrowLeft, Calendar, MapPin, RotateCw, User } from '@lucide/vue'
 import { usePedido } from '@/composables/usePedidos'
 import { isNotFound } from '@/composables/useRequest'
 import { formatarData } from '@/utils/format'
+import PropostasPedido from './PropostasPedido.vue'
 
 const route = useRoute()
 const pedidoId = computed(() => String(route.params.pedidoId))
@@ -53,5 +54,7 @@ const { data: pedido, loading, error, reload } = usePedido(pedidoId)
       </div>
       <p class="whitespace-pre-line text-color">{{ pedido.descricao }}</p>
     </article>
+
+    <PropostasPedido v-if="pedido" :pedido-id="pedido.id" />
   </section>
 </template>
